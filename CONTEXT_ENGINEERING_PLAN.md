@@ -61,7 +61,7 @@ token-resend arithmetic sketch, tested), lab 3 hook (policy version table,
 before the exercise; `index.Rmd` appendix sentence updated to name all three
 lab appendices; `{#four-failures}` ID added. Full render clean.
 
-Phase 2 (Module 2, agentic search) done 2026-11-15, not yet committed:
+Phase 2 (Module 2, agentic search) done 2026-11-15:
 - `claude/11` (Chapter 22): new `{#agentic-search}` section after the four
   families, with subsections `{#search-methods}` (method table, RRF formula,
   own weighted-RRF sketch showing a 3:1 weight silences the keyword leg,
